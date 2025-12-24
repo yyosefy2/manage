@@ -25,4 +25,4 @@ logs/
 *.tgz
 *.sqlite
 *.db
-swagger.yaml
+
